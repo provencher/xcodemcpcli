@@ -1,0 +1,33 @@
+{
+  "name": "xcodemcpcli",
+  "version": "0.1.0",
+  "description": "Standalone CLI for driving Xcode through the Xcode MCP bridge.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "xcodemcpcli": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "examples"
+  ],
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "tsx --test src/**/*.test.ts",
+    "start": "node build/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.20.0",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

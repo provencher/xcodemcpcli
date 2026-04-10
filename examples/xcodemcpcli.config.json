@@ -1,0 +1,12 @@
+{
+  "projectPath": "/path/to/MyApp.xcodeproj",
+  "scheme": "MyApp",
+  "configuration": "Debug",
+  "mcp": {
+    "transport": "stdio",
+    "command": "xcrun",
+    "args": ["mcpbridge"],
+    "buildTool": "BuildProject",
+    "testTool": "RunSomeTests"
+  }
+}
