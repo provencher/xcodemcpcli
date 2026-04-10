@@ -2,7 +2,7 @@
 
 A CLI for driving Xcode builds, tests, and launches through the Xcode MCP bridge. It solves two problems when working with AI coding agents:
 
-1. **Persistent daemon** — keeps a long-lived MCP session alive so Xcode's permission prompts only fire once, not on every tool call.
+1. **Persistent daemon** — a shared process holds the MCP session, so Xcode's permission prompt fires once instead of once per agent.
 2. **Build/test queue** — serializes Xcode work through a ticketed queue so multiple parallel agents share a single Xcode session without stomping on each other, optimizing compile time.
 
 ## Features
